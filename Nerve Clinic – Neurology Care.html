@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nerve Clinic – Neurology Care</title>
+<meta name="claude:search" content="Marketing website for Nerve Clinic, a neurology clinic for brain, spine and nerve disorders. Visitors read about services, doctors and patient stories, and request an appointment with a form. Bold condensed headlines, a purple-to-blue gradient hero with a glowing brain, and neon green buttons. Similar to a modern healthcare landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8f6;--ink:#111;--mut:#555;--card:#fff;--line:#e6e1ea;--green:#ffb867;--violet:#7a5cf0;--deep:#4b3fc7;--sky:#a9d3e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14121c;--ink:#f3f0fa;--mut:#b4aec6;--card:#1d1a29;--line:#322d47}}
+:root[data-theme="dark"]{--bg:#14121c;--ink:#f3f0fa;--mut:#b4aec6;--card:#1d1a29;--line:#322d47}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:99px;font-weight:600;font-size:16px;border:0;cursor:pointer;font-family:inherit;color:#111}
+.g{background:var(--green)}.w{background:#fff}.d{background:#111;color:#fff}
+.btn svg{width:16px;height:16px}
+.hero{background:linear-gradient(135deg,#f0f1ff 0%,#dcd9fb 55%,#ecc9f2 100%);position:relative;overflow:hidden;color:#17171c;min-height:min(880px,100vh);display:flex;flex-direction:column}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px max(24px,5vw);position:relative;z-index:5;gap:20px}
+.logo{display:flex;align-items:center;gap:8px;font:700 32px/1 Figtree,sans-serif;letter-spacing:-.03em}
+.logo svg{width:44px;height:44px}
+.links{display:flex;gap:34px;font-weight:500}
+.navr{display:flex;gap:10px;align-items:center}
+.o{background:transparent;border:1.5px solid #17171c}
+.round{width:46px;height:46px;border-radius:50%;background:#17171c;display:none;place-items:center;color:#fff;border:0;cursor:pointer}
+.round svg{width:22px;height:22px}
+.hc{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;max-width:1280px;width:100%;margin:0 auto;padding:10px max(24px,5vw) 90px}
+.hero h1{font-size:clamp(40px,5.4vw,70px);line-height:1.08;letter-spacing:-.025em}
+.hero p{max-width:540px;margin:26px 0 36px;font-size:19px;line-height:1.7}
+.hero .btn{padding:17px 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.vis{position:relative;aspect-ratio:1.05}
+.brain{width:100%;height:100%;display:block}
+.pill{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.5);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.8);border-radius:99px;padding:11px 22px;font-weight:500;font-size:18px}
+.pill::before{content:"";width:10px;height:10px;border-radius:50%;background:#17171c}
+.rev{position:absolute;right:max(24px,5vw);bottom:34px;display:flex;align-items:center;gap:14px}
+.avs{display:flex}
+.avs i{width:48px;height:48px;border-radius:50%;border:2px solid #e8e2f8;margin-left:-10px;display:grid;place-items:end center;overflow:hidden}
+.avs i:first-child{margin:0}
+.avs svg{width:30px;fill:#fff;opacity:.9}
+.avs .pl{background:#a9a6b8;color:#17171c;font-size:28px;place-items:center;font-style:normal}
+.rev b{display:block;font-size:19px;font-weight:600}
+.rev span{letter-spacing:3px;font-size:20px}
+section{padding:90px max(24px,5vw)}
+.wrap{max-width:1160px;margin:auto}
+h2{font-size:clamp(36px,5vw,60px);max-width:720px}
+.lead{color:var(--mut);max-width:540px;margin:16px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:30px}
+.card:nth-child(2){border-radius:28px 28px 90px 28px}
+.card h3{font-size:28px;margin:18px 0 10px}
+.card p{margin:0;color:var(--mut)}
+.ico{width:58px;height:58px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.ico svg{width:28px;height:28px;stroke:#111;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.stats{background:#111;color:#fff;border-radius:40px;padding:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:30px;text-align:center}
+.stats b{display:block;font:600 64px/1 Figtree,sans-serif;color:var(--green)}
+.stats span{color:#cfc9e0}
+.docs .card{padding:0;overflow:hidden}
+.av{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,var(--sky),#b9a6f2)}
+.av svg{width:110px;fill:#fff;opacity:.92}
+.docs .in{padding:22px 26px 28px}
+.docs h3{font-size:26px;margin:0 0 4px}
+.docs p{font-size:15px}
+.appt{background:linear-gradient(120deg,#c9b9ee,#6f66e0 70%,var(--deep));border-radius:40px;padding:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center;color:#111}
+.appt h2{max-width:none}
+form{display:grid;gap:12px}
+input,select{font:inherit;padding:15px 20px;border-radius:99px;border:0;background:#fff;color:#111;width:100%}
+.ok{display:none;background:#fff;color:#111;border-radius:20px;padding:18px 22px;font-weight:600}
+footer{padding:50px max(24px,5vw) 40px;color:var(--mut);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+@media (max-width:860px){.links{display:none;position:absolute;top:84px;left:24px;right:24px;flex-direction:column;gap:14px;background:#fff;border-radius:20px;padding:20px 26px;box-shadow:0 20px 50px rgba(30,20,80,.25)}.links.open{display:flex}.round{display:grid}.btn.hide{display:none}.hc{grid-template-columns:1fr;padding-bottom:150px}.pill{font-size:15px;padding:8px 16px}.stats,.appt{padding:32px 24px;border-radius:28px}.stats b{font-size:48px}.rev{left:24px;right:auto}}
+@media (prefers-reduced-motion:no-preference){.brain{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-12px)}}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
+
+<header class="hero">
+<nav>
+  <a class="logo" href="#top" aria-label="Nerve Clinic home"><svg viewBox="0 0 44 44"><path d="M22 3C11 3 3 11 3 21s8 18 19 18c3 0 6-.7 8-2L40 41l-3-9c3-3 5-7 5-11C42 11 33 3 22 3z" fill="none" stroke="#17171c" stroke-width="3.5" stroke-linejoin="round"/><circle cx="21" cy="21" r="7" fill="#17171c"/></svg>Nerve</a>
+  <div class="links" id="nl"><a href="#services">Services</a><a href="#doctors">Our doctors</a><a href="#results">Results</a><a href="#book">Book a visit</a></div>
+  <div class="navr"><a class="btn o hide" href="#book">Patient login</a><a class="btn d hide" href="#book">Book a visit</a><button class="round" id="mb" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h16M4 15h16"/></svg></button></div>
+</nav>
+<div class="hc" id="top">
+  <div>
+    <h1>Neurology care for brain, spine &amp; nerve disorders</h1>
+    <p>Specialist neurologists who diagnose and treat conditions of the brain, spine and nerves, with clear answers and a care plan built around you.</p>
+    <div class="cta"><a class="btn d" href="#book">Request an appointment</a><a class="btn o" href="#services">Our services</a></div>
+  </div>
+  <div class="vis"><svg class="brain" viewBox="0 0 640 600" role="img" aria-label="Glowing 3D brain illustration">
+<defs><linearGradient id="bg" x1="0" x2="1" y1=".3" y2=".7"><stop offset="0" stop-color="#7f98e6"/><stop offset=".4" stop-color="#b3a6ee"/><stop offset=".8" stop-color="#f3c6dc"/><stop offset="1" stop-color="#fde6e0"/></linearGradient>
+<radialGradient id="hl" cx="45%" cy="25%" r="60%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="cb" x1="0" x2="1"><stop offset="0" stop-color="#9b86e0"/><stop offset="1" stop-color="#f0b9d6"/></linearGradient>
+<filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter><filter id="sh"><feGaussianBlur stdDeviation="22"/></filter></defs>
+<ellipse cx="400" cy="570" rx="190" ry="30" fill="#a98be0" opacity=".45" filter="url(#sh)"/>
+<path d="M395 420c10 50 20 100 40 140" fill="none" stroke="#c9b9f0" stroke-width="40" stroke-linecap="round"/>
+<ellipse cx="470" cy="440" rx="120" ry="70" transform="rotate(-12 470 440)" fill="url(#cb)"/>
+<g fill="none" stroke="#6d4fb8" stroke-opacity=".5" stroke-width="2.5"><path d="M380 450c60 30 140 10 190-40M385 435c60 25 130 5 180-35M400 465c50 20 110 5 150-20M420 480c40 10 80 0 110-14"/></g>
+<path d="M70 290C30 190 100 70 230 55c60-30 150-30 205 5 120 5 195 100 175 200-15 80-80 130-160 140-30 40-100 40-130 5-60 30-140 0-170-70-40-5-65-25-80-45z" fill="url(#bg)"/>
+<path d="M70 290C30 190 100 70 230 55c60-30 150-30 205 5 120 5 195 100 175 200-15 80-80 130-160 140-30 40-100 40-130 5-60 30-140 0-170-70-40-5-65-25-80-45z" fill="url(#hl)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"><path d="M120 150c40-30 60 10 95-15M110 230c40-25 55 15 90-10M150 310c35-20 55 10 85-8M450 110c30 20 55-10 85 15M500 190c-30 10-30 40-60 40M470 290c25-15 45 10 70-10"/></g>
+<g fill="none" stroke="#6a78d4" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"><path d="M95 200c30 20 50-10 80 10M130 270c25 20 45-5 70 12M520 130c-20 25 5 45-20 65M560 250c-25 5-25 35-50 40"/></g>
+<g fill="none" stroke="#ff9d2e" stroke-linecap="round" stroke-width="12" filter="url(#gl)"><path d="M300 90c-30 70 30 110-10 190s-20 80-40 120M370 100c-10 60 40 90 10 150s0 70-20 110M240 140c-25 50 15 80-15 130M430 160c-20 40 10 60-10 110"/></g>
+<g fill="none" stroke="#fff1b8" stroke-linecap="round" stroke-width="3.5"><path d="M300 90c-30 70 30 110-10 190s-20 80-40 120M370 100c-10 60 40 90 10 150s0 70-20 110M240 140c-25 50 15 80-15 130M430 160c-20 40 10 60-10 110"/></g>
+<path d="M230 400c60-60 150-70 230-30 20 10 20 50-10 60-80 30-170 10-220-30z" fill="#a89be8" opacity=".9"/>
+<path d="M240 400c60-45 140-50 210-20" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round"/>
+</svg>
+    <span class="pill" style="left:2%;top:10%">Brain health</span>
+    <span class="pill" style="right:-2%;top:24%">Spine care</span>
+    <span class="pill" style="left:22%;bottom:12%">Nerve testing</span>
+  </div>
+</div>
+<div class="rev"><div class="avs"><i style="background:#3b4a6b"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9 10-9s10 3 10 9z"/></svg></i><i style="background:#c28a6a"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9 10-9s10 3 10 9z"/></svg></i><i style="background:#d9a58f"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9 10-9s10 3 10 9z"/></svg></i><i class="pl">+</i></div><div><b>12k+ patient reviews</b><span aria-label="5 stars">★★★★★</span></div></div>
+</header>
+
+<main>
+<section id="services"><div class="wrap">
+  <h2>Specialist care for every part of your nervous system</h2>
+  <p class="lead">From first consultation to long-term recovery, one coordinated team looks after you.</p>
+  <div class="grid">
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V4a3 3 0 0 0-3 0zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></svg></div><h3>Brain disorders</h3><p>Care for epilepsy, migraine, stroke recovery, dementia and memory loss.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v3M10 7h4M10.5 10h3M10 13h4M10.5 16h3M11 19h2"/></svg></div><h3>Spine care</h3><p>Diagnosis and non-surgical treatment for back pain, sciatica and spinal nerve compression.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div><h3>Nerve disorders</h3><p>Testing and treatment for neuropathy, tremor, numbness and muscle weakness.</p></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Diagnostics</h3><p>On-site MRI review, EEG and nerve conduction studies with results in days.</p></article>
+  </div>
+</div></section>
+
+<section id="results" style="padding-top:0"><div class="wrap">
+  <div class="stats">
+    <div><b>25+</b><span>Years of neurology practice</span></div>
+    <div><b>18k</b><span>Patients treated</span></div>
+    <div><b>12</b><span>Board-certified specialists</span></div>
+    <div><b>96%</b><span>Patients who would recommend us</span></div>
+  </div>
+</div></section>
+
+<section id="doctors" class="docs" style="padding-top:0"><div class="wrap">
+  <h2>Meet your neurology team</h2>
+  <p class="lead">Every plan is reviewed by a specialist who works only on your condition area.</p>
+  <div class="grid">
+    <article class="card"><div class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg></div><div class="in"><h3>Dr. Anika Rao</h3><p>Epilepsy and headache medicine</p></div></article>
+    <article class="card"><div class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg></div><div class="in"><h3>Dr. Marcus Hale</h3><p>Spine and neuromuscular disorders</p></div></article>
+    <article class="card"><div class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg></div><div class="in"><h3>Dr. Lena Ortiz</h3><p>Memory and movement disorders</p></div></article>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <div class="appt">
+    <div><h2>Request an appointment</h2><p style="max-width:420px;margin-top:16px">Tell us what you need and our care team will call you within one working day.</p></div>
+    <form id="f">
+      <input name="n" placeholder="Full name" aria-label="Full name" required>
+      <input name="p" type="tel" placeholder="Phone number" aria-label="Phone number" required>
+      <select name="s" aria-label="Area of care"><option>Brain disorders</option><option>Spine care</option><option>Nerve disorders</option><option>Diagnostics</option></select>
+      <button class="btn d" type="submit">Request an appointment</button>
+      <div class="ok" id="ok" role="status">Request sent. We will call you within one working day.</div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div><b style="color:var(--ink)">Nerve Clinic</b><br>Neurology care for brain, spine &amp; nerve disorders.</div><div>Mon–Sat, 8:00 am – 6:00 pm<br>For emergencies, call your local emergency number.</div></div></footer>
+
+<script>
+var mb=document.getElementById('mb'),nl=document.getElementById('nl');
+mb.onclick=function(){var o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+nl.onclick=function(){nl.classList.remove('open')};
+document.getElementById('f').onsubmit=function(e){e.preventDefault();this.querySelector('button').style.display='none';document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
